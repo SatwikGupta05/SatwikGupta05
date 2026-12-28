@@ -1,0 +1,28 @@
+{
+  "username": "SatwikGupta05",
+  "name": "Satwik Gupta",
+  "accent": "#C4B5FD",
+  "roles": ["Cloud security", "infrastructure automation", "AI infrastructure"],
+  "chips": ["@SatwikGupta05", "Open to internships"],
+  "headlines": [
+    "I build and harden the systems that run things.",
+    "Cloud security, Terraform, Docker, and AI infra.",
+    "SRM University AP - B.Tech CS, 3rd year."
+  ],
+  "about": "Third-year B.Tech CS student at SRM University AP, based in Kanpur. I care about what sits under the abstraction: networking, identity, and container isolation. My work sits between cloud security, infrastructure automation, and AI infrastructure.",
+  "now": "AWS security, Terraform, Kubernetes basics, and model serving.",
+  "links": [
+    {"kind": "website", "label": "Portfolio", "handle": "satwikgupta.in", "url": "https://satwikgupta.in/"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/satwikgupta05", "url": "https://linkedin.com/in/satwikgupta05"},
+    {"kind": "x", "label": "X", "handle": "@satwik__gupta", "url": "https://x.com/satwik__gupta"},
+    {"kind": "github", "label": "GitHub", "handle": "@SatwikGupta05", "url": "https://github.com/SatwikGupta05?tab=repositories"}
+  ],
+  "work_subtitle": "selected security and infra builds",
+  "projects": [
+    {"repo": "Malware_Analyzer", "description": "Event-driven AWS malware pipeline with ClamAV, YARA, and an isolated sandbox.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "CloudWise", "description": "Natural-language infra requests to costed, audited Terraform and diagrams.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "VisualDocker", "description": "Visual Docker canvas for Compose generation, deploy, teardown, and AI diagnosis.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "InfraMind", "description": "Pinpoints the first divergent run stage with cited logs and RAG chat.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "cpp", "js", "rust", "bash", "aws", "cloudflare", "linux", "docker", "nginx", "githubactions", "jenkins"]
+}
